@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <rect width="800" height="800" fill="#fff6ee"/>
+  <rect x="100" y="120" width="600" height="560" rx="34" fill="#ffe5cf"/>
+  <text x="400" y="390" text-anchor="middle" fill="#8c4f1a" font-size="66" font-family="Arial, sans-serif" font-weight="700">JAKET</text>
+  <text x="400" y="455" text-anchor="middle" fill="#a96225" font-size="30" font-family="Arial, sans-serif">Kategori Produk</text>
+</svg>

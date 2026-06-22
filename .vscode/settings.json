@@ -1,0 +1,12 @@
+{
+  "chat.tools.terminal.autoApprove": {
+    "/^Set-Location -Path \"c:/xampp/htdocs/sandangprima\"; php -l application/controllers/Pelanggan\\.php$/": {
+      "approve": true,
+      "matchCommandLine": true
+    },
+    "/^Set-Location \"c:/xampp/htdocs/sandangprima\"; \\$target = \"<\\?php `\\$this->load->view\\('templates/admin_layout', \\['title' => `\\$title\\]\\); \\?>\"; \\$files = Get-ChildItem -Path \"application/views/admin\" -Recurse -Filter \"\\*\\.php\"; foreach \\(\\$f in \\$files\\) \\{ \\$lines = Get-Content \\$f\\.FullName; if \\(\\$lines\\.Count -gt 0 -and \\$lines\\[0\\]\\.Trim\\(\\) -eq \\$target\\) \\{ if \\(\\$lines\\.Count -gt 1\\) \\{ Set-Content -Path \\$f\\.FullName -Value \\$lines\\[1\\.\\.\\(\\$lines\\.Count-1\\)\\] \\} else \\{ Set-Content -Path \\$f\\.FullName -Value @\\(\\) \\} \\} \\}$/": {
+      "approve": true,
+      "matchCommandLine": true
+    }
+  }
+}
